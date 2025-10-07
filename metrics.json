@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.8369749939305656,
+  "precision": 0.40299205236091634,
+  "recall": 0.9288793103448276,
+  "f1": 0.5621128138245843,
+  "roc_auc": 0.9434762547761686,
+  "best_params": {
+    "clf__class_weight": "balanced",
+    "clf__criterion": "entropy",
+    "clf__max_depth": 6,
+    "clf__min_samples_leaf": 8,
+    "clf__min_samples_split": 20
+  }
+}
